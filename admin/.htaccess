@@ -1,0 +1,8 @@
+# Admin folder — no directory listing
+Options -Indexes
+
+# Optional: restrict by IP on production
+# Uncomment and set your IP to lock admin to your office IP only:
+# Order Deny,Allow
+# Deny from all
+# Allow from YOUR.OFFICE.IP.HERE

@@ -1,0 +1,16 @@
+# Secrets & local/production credentials
+includes/config.php
+.env
+.env.*
+
+# User-uploaded files (keep folder security rule)
+uploads/*
+!uploads/.htaccess
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
